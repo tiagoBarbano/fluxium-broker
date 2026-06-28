@@ -1,0 +1,2 @@
+{"id": "c96d7fd727d04303a87841392cdfd0c3", "action": "add", "payload": {"type": "registry_add", "node_id": "broker-2", "host": "127.0.0.1", "port": 46677, "topic": "topic-B", "worker_id": "w-B"}, "created_at": 1782683734.408573}
+{"id": "6a16e44002b44c01b1c499af2939b9a1", "action": "remove", "payload": {"type": "registry_remove", "node_id": "broker-2", "host": "127.0.0.1", "port": 46677, "worker_id": "w-B", "topic": "topic-B"}, "created_at": 1782683734.9117532}

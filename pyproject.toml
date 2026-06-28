@@ -1,0 +1,17 @@
+[project]
+name = "fluxium-broker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "msgspec>=0.21.1",
+    "opentelemetry-exporter-otlp>=1.42.1",
+    "opentelemetry-instrumentation-asyncio>=0.63b1",
+    "opentelemetry-sdk>=1.42.1",
+    "prometheus-client>=0.25.0",
+    "py-spy>=0.4.2",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "uvloop>=0.22.1",
+]

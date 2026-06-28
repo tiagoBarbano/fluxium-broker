@@ -1,0 +1,1 @@
+uv run main.py --node-id broker-2 --port 9001

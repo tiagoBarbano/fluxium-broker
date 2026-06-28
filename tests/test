@@ -1,0 +1,22 @@
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+uv run client.py bench 100000 50 &
+
+wait
