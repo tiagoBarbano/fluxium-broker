@@ -8,8 +8,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from sdk.worker import Worker, subscribe
-# from sdk.monitoring import init_opentelemetry
-# init_opentelemetry(service_name="pricing_worker_example")
+from sdk.monitoring import init_opentelemetry
+init_opentelemetry(service_name="pricing_worker_example")
 
 @subscribe("pricing.calculate")
 async def calculate_pricing(payload):

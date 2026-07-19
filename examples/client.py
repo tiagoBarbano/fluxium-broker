@@ -16,9 +16,9 @@ if str(ROOT) not in sys.path:
 
 from sdk.client import Client
 
-# from sdk.monitoring import init_opentelemetry
+from sdk.monitoring import init_opentelemetry
 
-# init_opentelemetry(service_name="request_reply_example")
+init_opentelemetry(service_name="request_reply_example")
 
 
 # @tracer.start_as_current_span("single_request")

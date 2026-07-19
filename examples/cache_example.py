@@ -9,6 +9,9 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from sdk.client import Client
+from sdk.client import Client
+
+from sdk.monitoring import init_opentelemetry
 
 
 async def main():
